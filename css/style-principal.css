@@ -1,0 +1,19 @@
+@import "./style-index.css";
+
+*,
+h1 {
+  margin: 0;
+  padding: 0;
+}
+
+a {
+  text-decoration: none;
+}
+
+ul {
+  list-style-type: none;
+}
+
+.main {
+  background-image: url("../red-grunge-background.jpg");
+}
