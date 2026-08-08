@@ -211,6 +211,10 @@ hr {
   margin: 0 auto;
 }
 
+.outros-projetos .contatos-rapido {
+  width: 300px;
+}
+
 .contatos .contatos-rapido {
   background-color: #9E0000;
   width: 85%;
@@ -224,6 +228,7 @@ hr {
   height: 360px;
   margin: 0 auto;
   color: white;
+  position: relative;
   
 }
 
@@ -239,10 +244,11 @@ hr {
 
 .contatos .titulo2 {
   position: absolute;
-  left: 35%;
+  left: 50%;
+  transform: translateX(-50%);
   top:-30px;
-  width: 20%;
-  padding: 0 40px;
+  width: min(50%, 300px);
+  padding: 0 15px;
   height: 50px;
   text-align: center;
   padding-top: 13px;
