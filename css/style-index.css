@@ -101,7 +101,8 @@
 
 .titulo2 {
   position: absolute;
-  left: 60px;
+  left: 50%;
+  transform: translateX(-50%);
   bottom:-17px;
   width: 50%;
   height: 30px;
@@ -137,14 +138,15 @@
 }
 
 .texto4 {
-  padding-top: 90px;
   margin: 0 auto;
-  width: 50%;
+  width: min(100%, 500px);
+  padding: 0 20px;
+  padding-top: 90px;
 }
 
 
  .texto2 span {
-  display: inline-block
+  display: inline-block;
   width: 80%;
 }
 
@@ -218,14 +220,16 @@ hr {
 .contatos .contatos-rapido {
   background-color: #9E0000;
   width: 85%;
-  height: 450px;
+  height: auto;
+  padding-bottom: 50px;
   margin: 0 auto;
   color: white;
+  margin-top: 80px;
 }
 
 .contatos .container3 {
   width: 97%;
-  height: 360px;
+  height: auto;
   margin: 0 auto;
   color: white;
   position: relative;
