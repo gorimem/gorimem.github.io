@@ -204,8 +204,9 @@ hr {
 .contatos-rapido {
   background-color: #610000;
   width: 100%;
-  height: 190px;
   margin: 0 auto;
+  display: grid;
+place-items: center;
 }
 
 .outros-projetos .contatos-rapido {
@@ -385,6 +386,7 @@ ul {
   position: relative;
   width: 49%;
   min-width: 200px;
+  height: auto;
 }
 
 .container2 {
@@ -397,13 +399,27 @@ ul {
   margin-right: 20px;
 }
 
-@media (max-width: 540px) {
+@media (max-width: 690px) {
 
 .contatos-rapido,
 .dados-inicias {
   margin-bottom: 50px;
-  width: 100%;
- 
+  width: 100%; 
 }
-  .container2 {}
+.contatos-rapido{
+  padding-top: 40px;
+  padding-bottom: 20px;
 }
+}
+
+.indexbody .texto3 {
+display: grid;
+place-items: center;
+width: 210px;
+}
+
+.indexbody span {
+  display: block;
+}
+
+
